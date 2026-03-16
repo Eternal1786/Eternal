@@ -1,0 +1,34 @@
+# --- Şifrələr və API Açarları (Təhlükəsizlik) ---
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+auth.json
+
+# --- Sistem Zibilləri ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Redaktor və IDE (VS Code, JetBrains) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Ağır Qovluqlar (Deponu ağırlaşdıranlar) ---
+node_modules/
+venv/
+.venv/
+env/
+bin/
+obj/
+dist/
+build/
+
+# --- Loglar ---
+*.log
+npm-debug.log*
+yarn-error.log*
